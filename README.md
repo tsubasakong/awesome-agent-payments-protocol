@@ -326,6 +326,10 @@
 - [mppx identity support (Aug 12, 2026)](https://mpp.dev/blog/mppx-identity-support) — Verify agent identity across HTTP requests and payment retries
 - [mppx for agent SDKs and harnesses (Jul 27, 2026)](https://mpp.dev/blog/mppx-agent-runtimes) — Hooks connecting agent runtimes to paid tools and HTTP services through MPP; mpp.dev now lists **Amazon, Alchemy, Browserbase, Cloudflare, Dune, Parallel, and Visa** as integrations
 
+#### Live Services
+
+- [Worklittle](https://docs.worklittle.com/pricing) - Job search and job application API for agents. Searches 7.5M+ open jobs pulled from company career pages and applies to jobs for the user, plus tailored resumes and cover letters. When an API key runs out of credit, the `402` carries an **MPP** `WWW-Authenticate: Payment` card charge (`method="stripe"`, `intent="charge"`), and the request runs once it is paid. Also on MCP and A2A. ([OpenAPI](https://api.worklittle.com/openapi.json))
+
 ### A2A Implementation
 
 - [A2A Samples Repository](https://github.com/a2aproject/a2a-samples) — Hello-world, multi-agent, and framework-specific examples
