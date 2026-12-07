@@ -284,6 +284,7 @@
 ### AP2 Implementation
 
 - [AP2 Python & Android Samples](https://github.com/google-agentic-commerce/AP2)
+- [Openbuy](https://github.com/borjasolerme/Openbuy) — Open-source TypeScript merchant SDK (MIT) that applies AP2 mandates as spending limits and verifies mandate chains, with ACP, UCP, Web Bot Auth, Visa TAP and Mastercard Agent Pay support
 
 ### x402 Implementation
 
