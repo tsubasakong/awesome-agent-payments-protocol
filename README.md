@@ -303,12 +303,14 @@
 - [Coinbase for Agents](https://www.coinbase.com/blog/coinbase-for-agents) — MCP server connecting external agents (ChatGPT, Claude) to a Coinbase account; uses **x402** to pay for premium research APIs and on-demand compute with no login/subscription. Agents run in a ring-fenced sub-portfolio with user-defined capital/asset limits. Launched Jun 11, 2026. ([TechCrunch](https://techcrunch.com/2026/06/11/coinbase-debuts-mcp-for-agent-trading/))
 - [Ripple XRPL AI Starter Kit](https://ripple.com/insights/xrpl-ai-starter-kit/) — Developer kit for agentic payments on the XRP Ledger via **x402**, settling in XRP and **RLUSD**. First-phase release ships an XRPL Docs MCP server, two Claude skills (wallet + payment ops), and x402 integration; 3–5s settlement with fixed fees. Named a settlement partner in Mastercard AP4M. Launched Jun 10, 2026. ([PYMNTS](https://www.pymnts.com/blockchain/2026/ripple-targets-agentic-payments-market-with-xrpl-starter-kit/))
 - [Glassnode agentic data access](https://research.glassnode.com/agentic-payments-glassnode-data-for-your-ai-agent/) — Pay-per-call access to on-chain metrics via **x402** in USDC — no API keys, subscriptions, or signup; MCP-capable agents discover an endpoint's price, pay, and retrieve data autonomously (Aug 2026)
+- [Kopachelli API Fleet](https://x402-catalog.kopachelli.workers.dev/v1/catalog) — 486 x402-payable data APIs on Cloudflare Workers: government open data (Socrata, CKAN, ArcGIS), scientific APIs, finance, weather, geocoding. $0.005–$0.05 USDC per call on Base, Polygon, Arbitrum or World; every 402 carries Bazaar discovery extensions. ([llms.txt](https://x402-catalog.kopachelli.workers.dev/llms.txt), [MCP server](https://github.com/Kopachelli/x402-mcp))
 
 #### SDKs & Libraries
 
 - [x402 Monorepo (GitHub)](https://github.com/coinbase/x402) — `@x402/core`, `@x402/evm`, `@x402/svm`, `@x402/axios`, `@x402/fetch`, `@x402/express`, `@x402/hono`, `@x402/next`, `@x402/paywall`
 - [x402 Rust crates + Facilitator](https://github.com/x402-rs/x402-rs)
 - [x402-proxy](https://github.com/cascade-protocol/x402-proxy) — `curl` for x402 paid APIs. Auto-pays HTTP 402 responses with USDC, with MCP stdio proxy for AI agents
+- [x402-receipt](https://github.com/Kopachelli/x402-receipt) — Zero-dependency TypeScript library that verifies x402 payment artifacts: decodes `PAYMENT-REQUIRED`/`PAYMENT-SIGNATURE` headers, cross-checks scheme, network, amount and payTo, validates EIP-3009 authorizations and sanity-checks facilitator settlement responses
 
 ### ACP Implementation
 
