@@ -217,6 +217,7 @@
 #### RAILS (research)
 
 - [RAILS: Verification-Native Clearing for Agentic Commerce](https://arxiv.org/abs/2606.08790) — Academic framing of the same gap: argues **clearing is the missing primitive** and that the existing protocol stack assumes a determination none of it generates. See [Research Papers](#research-papers) for detail
+- [PriorSeal](https://github.com/imokokok/PriorSeal) - Evidence layer for agent actions and x402 payments: seals actions and payment flows into signed, offline-verifiable records (EIP-712 attestations, EIP-3009 payment authorizations) broadcast across six chains, with witness co-signs and bundle routing (Verified Action: Seal / Witness / Match / Review). Ships [priorseal-sdk](https://www.npmjs.com/package/priorseal-sdk), a TypeScript SDK
 
 > **Relationship to ERC-8183:** ERC-8183 solves adjudication *on-chain and in-contract* for agent-to-agent service delivery, with a designated Evaluator and escrowed funds. AEP, LCP and RAILS are protocol-agnostic and operate alongside card rails, stablecoin rails, and conversational checkout alike — evidence and legal context rather than escrow.
 
