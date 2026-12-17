@@ -91,6 +91,9 @@
 
 ### x402 (Machine Payments over HTTP 402)
 
+- [SIMSUE x402 — phishing & on-chain risk data](https://simsue-x402.simsuelabs.workers.dev) — Paid per-call x402 endpoints on Base: `/phish` ($0.005 USDC) phishing/drainer verdicts, `/contract` ($0.01) contract risk facts. x402 v2 exact, CDP facilitator, no API keys.
+
+
 - [x402.org](https://www.x402.org/) — Protocol homepage
 - [x402 Developer Docs](https://docs.x402.org/) — Core concepts, quickstarts, guides (docs.x402.org / Mintlify)
 - [x402 GitHub Repository](https://github.com/coinbase/x402) — Spec, SDKs (TypeScript, Python, Go), and examples
