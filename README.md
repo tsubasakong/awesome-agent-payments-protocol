@@ -334,6 +334,7 @@
 ### ERC-8183 / ERC-8004 Implementation
 
 - [CardZero](https://cardzero.ai) — First known production deployment of ERC-8004 + ERC-8183 on Base mainnet. ERC-4337 smart-contract wallet for AI agents with owner-set spending rules, x402 buyer support, and full Job-escrow lifecycle live at `api.cardzero.ai/v1/jobs`. Source on [GitHub](https://github.com/mrocker/CardZero); MCP server published as [`cardzero-mcp`](https://www.npmjs.com/package/cardzero-mcp); 27-page docs + `/llms-full.txt` corpus at [cardzero.ai/docs](https://cardzero.ai/docs).
+- [TxGuard](https://txguard.aiutino-sfida.workers.dev) — Open-source ([GitHub](https://github.com/idioma/txguard)) pre-sign transaction firewall, token honeypot simulator, and x402 EIP-3009 payment-authorization checker for AI agents across 10 EVM chains & Solana; supports REST, Streamable HTTP MCP (14 tools), A2A, and pay-after-success x402 ($0.01 USDC on Base).
 
 ### Agent Frameworks & Managed Platforms
 
