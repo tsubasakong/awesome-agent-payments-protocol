@@ -91,6 +91,7 @@
 
 ### x402 (Machine Payments over HTTP 402)
 
+- [StunList Agent Credit Bureau](https://credit.stunlist.com) — Independent 0-100 trust scores (A+ to F) for 13,000+ x402 sellers and MCP tools, with on-chain verified buyer outcomes and open-source pre-payment middleware ([GitHub](https://github.com/stunlist1/agent-credit-bureau)).
 - [x402.org](https://www.x402.org/) — Protocol homepage
 - [x402 Developer Docs](https://docs.x402.org/) — Core concepts, quickstarts, guides (docs.x402.org / Mintlify)
 - [x402 GitHub Repository](https://github.com/coinbase/x402) — Spec, SDKs (TypeScript, Python, Go), and examples
